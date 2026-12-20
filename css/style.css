@@ -306,3 +306,51 @@ h4 {
         padding-top: 4.5rem;
     }
 }
+
+
+/* Single-project portfolio refinement */
+
+.hero-content {
+    grid-template-columns: 1fr;
+    max-width: 950px;
+}
+
+.project-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 950px;
+    margin-inline: auto;
+}
+
+.project-card > img {
+    aspect-ratio: auto;
+    object-fit: contain;
+    width: 100%;
+    height: auto;
+}
+
+.project-content h4 {
+    margin-top: 1.5rem;
+}
+
+section[id],
+#skills {
+    scroll-margin-top: 150px;
+}
+
+#skills {
+    margin-top: 2rem;
+}
+
+@media (max-width: 620px) {
+    .section {
+        padding: 3rem 0;
+    }
+
+    .project-content {
+        padding: 1rem;
+    }
+
+    .contact-section {
+        overflow-wrap: anywhere;
+    }
+}
